@@ -1,0 +1,69 @@
+# The directory Mix will write compiled artifacts to.
+_build/
+
+# If you run "mix test --cover", coverage assets end up here.
+cover/
+
+# The directory Mix downloads your dependencies sources to.
+deps/
+
+# Where 3rd-party dependencies like ExDoc output generated docs.
+doc/*
+
+# Ignore .fetch files in case you like to edit your project deps locally.
+/.fetch
+
+# If the VM maps ephemeral files, consider ignoring them.
+/*.ez
+
+# Ignore package tarball (built via "mix hex.build").
+/pzdcserver-*.tar
+
+# Ignore assets that are produced by build tools.
+/priv/static/assets/
+
+# Ignore digested assets cache.
+/priv/static/cache_manifest.json
+
+# In case you use Node.js/npm, you want to ignore these.
+/node_modules/
+
+# SQLite database files
+*.db
+*.db-*
+
+# The config/runtime.exs file is used for runtime configuration
+# and should not be committed to version control.
+# config/runtime.exs
+
+# Environment variables
+.env
+.env.*
+.{}.env
+
+# Editor/IDE files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Crash dumps
+erl_crash.dump
+
+# Dialyzer PLT files
+*.plt
+.plt/
+
+# Test artifacts
+/test/tmp/
+/test/logs/
